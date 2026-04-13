@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "react-loading-skeleton/dist/skeleton.css";
+
+@theme {
+  /* Status Colors — Asset Objects */
+  --color-status-operation: #059669;
+  --color-status-operation-bg: #d1fae5;
+  --color-status-planned: #4f46e5;
+  --color-status-planned-bg: #e0e7ff;
+  --color-status-out: #e11d48;
+  --color-status-out-bg: #ffe4e6;
+  --color-status-scrapped: #475569;
+  --color-status-scrapped-bg: #f1f5f9;
+
+  /* Status Colors — PM Actions */
+  --color-status-preliminary: #d97706;
+  --color-status-preliminary-bg: #fef3c7;
+  --color-status-active: #059669;
+  --color-status-active-bg: #d1fae5;
+  --color-status-obsolete: #475569;
+  --color-status-obsolete-bg: #f1f5f9;
+}
+
+/* Skeleton pulse override */
+@keyframes skeleton-pulse {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
